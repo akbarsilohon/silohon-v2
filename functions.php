@@ -14,6 +14,16 @@
 define('SL2_NAME', 'Silohon V2');
 define('SL2_URI', get_template_directory_uri());
 define('SL2_DIR', get_template_directory());
+define('SL2_LOGO', get_template_directory_uri() . '/assets/logo2.png');
+define('SL2_ADMIN_ICON', get_template_directory_uri() . '/assets/favicon.min.svg');
+
+
+if(is_admin()){
+    require_once 'admin/index.php';
+}
+
+// Upstreaming function ------------------------
+require_once 'functions/tema.php';
 
 
 // Daftarkan css untuk view ---------------------

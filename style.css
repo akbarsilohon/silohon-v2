@@ -7,7 +7,9 @@
 * Description: Tema yang didesain khusus untuk plugin <a href="https://www.silohon.com/plugin/roket-adsense">Roket Adsense</a>.
 * Tags: Silohon, fast loading, blog, SEO, majalah, berita
 * ========================================== */
-@import url('https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=Roboto+Slab:wght@100..900&display=swap');
+:root{
+    --main-color: #043682;
+}
 *, *::after, *::before{
     margin: 0;
     padding: 0;
@@ -15,7 +17,7 @@
     box-sizing: border-box;
 }
 body{
-    font-family: 'PT Serif', serif;
+    font-family: "Inter", sans-serif;
     overflow-x: hidden;
     background-color: #fff;
 }
@@ -26,8 +28,8 @@ body{
     padding: 0 20px;
 }
 img{
-    width: 0;
-    height: 0;
+    max-width: 100%;
+    height: auto;
 }
 a{
     color: var(--main-color);
